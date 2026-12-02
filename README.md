@@ -1,4 +1,4 @@
-# ReZERO-TPT: late-game save
+# ReZERO-TPT-late-game-save
 
 A save file for **Re:ZERO -Starting Life in Another World- The Prophecy of the Throne** (PC).
 It contains **no game files**. You need your own copy of the game.
