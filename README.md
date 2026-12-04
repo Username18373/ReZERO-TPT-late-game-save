@@ -11,6 +11,7 @@ It contains **no game files**. You need your own copy of the game.
 | Missions | 8 of 8 battle missions recorded |
 | Album | All characters, poses and memories unlocked |
 | Items | All items marked as owned |
+| Profiles | All character profile pages revealed (global event flag 0 set) |
 
 **It is not a completed-story save.** The chapter after the last battle (4-5-10, flows
 `4051001`-`4051007`) crashes this build when loaded directly, probably because the
@@ -40,6 +41,7 @@ If slot 2 already has a save you want to keep, rename this file to an unused num
 - At offset 224: a 4-byte uncompressed size, followed by a zlib stream (`78 9C`).
 - The inflated body is a typed stream: `GlobalState` with the current script, flow id,
   album bit arrays and item map.
+- Profile page text is gated by `GlobalState.GetGlobalEvFlag(0)` (`globalEvValues[0]`); this save has it set to 1.
 - If you edit a save, recompute the CRC32 and the size field, or the game ignores it.
 
 ## Disclaimer
